@@ -27,7 +27,6 @@ The public homepage is a lightweight static site:
 
 - `index.html` — current homepage.
 - `docs/website-audit-v1.md` — standards-based expert-method desk audit and remaining validation work.
-- `assets/` — legacy assets retained from the superseded homepage; not loaded by the current homepage.
 
 ## Local development
 
