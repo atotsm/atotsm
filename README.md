@@ -28,7 +28,8 @@ The public homepage is a lightweight static site:
 - `index.html` — current homepage.
 - `docs/website-audit-v1.md` — standards-based expert-method desk audit and remaining validation work.
 - `docs/aiology/authentic-intelligence-assistant/PROJECT_CHARTER.md` — project charter for the Authentic Intelligence Assistant, including its applied and generalisable development tracks.
-- `docs/aiology/TAF_METHODOLOGY.md` — provisional TAF methodology for attention-aware project presentations, extracted from the supplied ZIP 01 example.
+- `docs/aiology/authentic-intelligence-assistant/INITIAL_USURY_KNOWLEDGE_STACK.md` — the initial seven-part Usurology knowledge domain selected for the assistant pilot.
+- `docs/aiology/TAF_METHODOLOGY.md` — provisional TAF methodology compared across the supplied ZIP 01 and ZIP 02 examples.
 
 ## Local development
 
