@@ -1,42 +1,47 @@
 # atotsm
 
-**A Taste of the Social Media**
+**Independent · Research · Ideas · Development**
 
-The central public gateway to an interconnected body of philosophical, intellectual, creative, technological and practical work.
+atotsm is an independent practice exploring systems, society, technology and the possibilities of what comes next.
 
-## Project principles
+## The practice
 
-- Static-first, lightweight and mobile-friendly.
-- No mandatory framework or build system.
-- Semantic HTML, custom CSS and minimal JavaScript.
-- Independent publications connect to the central ecosystem.
-- Shared identity, navigation and support infrastructure.
+The work is approached through three interrelated perspectives:
 
-## Project structure
+- **Usurology** — systems, structures, incentives, power and their consequences.
+- **Ikigaiology** — purpose, human potential, autonomy, cooperation and flourishing.
+- **Aiology** — artificial intelligence, intelligence amplification, evidence, governance and intelligent agency.
 
-- index.html — central landing page.
-- assets/css/ — visual styles.
-- assets/js/ — interactive behaviour.
-- assets/images/ — visual assets.
-- docs/ — architecture and development notes.
+These are connected perspectives, not separate departments or a required sequence.
+
+## Ways to engage
+
+- **Discover** — explore publications and free resources.
+- **Conversation** — private 30-minute phone conversation, €35.
+- **Support** — one-time voluntary contribution through the optional-contribution checkout on the free Gumroad resource.
+- **Collaborate** — begin with a paid conversation; clarify scope, responsibilities, timeline and payment in writing before work starts.
+
+## Website
+
+The public homepage is a lightweight static site:
+
+- `index.html` — current homepage.
+- `docs/website-audit-v1.md` — standards-based expert-method desk audit and remaining validation work.
 
 ## Local development
 
-Run python3 -m http.server 8000 --bind 127.0.0.1 from this directory.
+Run:
 
-Open http://127.0.0.1:8000 in your browser.
+```bash
+python3 -m http.server 8000 --bind 127.0.0.1
+```
 
-## Version 3 update
-
-V3 builds on the supplied V2 rather than replacing its narrative. It adds:
-
-- A visual, navigable map connecting the four main modes of exploration.
-- Social-sharing metadata and an explicit light colour-scheme declaration.
-- Improved mobile-menu accessibility and visual open-state feedback.
-- Responsive connection cards that remain usable on narrow screens.
-
-No external destinations, contact details, payment links or publication links have been invented. The original V2 narrative is retained in docs/v2-narrative.md.
+Open `http://127.0.0.1:8000`.
 
 ## Deployment
 
-The site is published through GitHub Pages from the main branch and repository root. The public address is https://atotsm.github.io/atotsm/. The first deployment can take several minutes after Pages is enabled.
+GitHub Pages is configured to publish from the `main` branch and repository root. The current public address is:
+
+https://atotsm.github.io/atotsm/
+
+The site uses no framework, remote font dependency, tracking script or third-party analytics by default.
