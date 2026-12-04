@@ -446,3 +446,4 @@ Further project TAFs will be added as sufficient material becomes available. The
 - [Something on The Reset and/or Transition — You Would Suggest](../../usurology/TAFS/SOMETHING_ON_THE_RESET_AND_OR_TRANSITION_YOU-WOULD-SUGGEST.md)
 - [Usurology — You Would Suggest](../../usurology/TAFS/USUROLOGY_YOU-WOULD-SUGGEST.md)
 - [The Abrahamic Knot — You Would Suggest](../../usurology/TAFS/THE_ABRAHAMIC_KNOT_YOU-WOULD-SUGGEST.md)
+- [Money is Thermodynamics — You Would Suggest](../../usurology/TAFS/MONEY_IS_THERMODYNAMICS_YOU-WOULD-SUGGEST.md)
