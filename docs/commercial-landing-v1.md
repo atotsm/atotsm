@@ -17,6 +17,7 @@
 - Added the four engagement routes and the confirmed €35 / €75 conversation distinction.
 - Clarified that launch contributions are one-time only.
 - Added responsive styling for the service and engagement sections.
+- Aligned the browser title, search description and social-sharing metadata with the independent research, ideas and development positioning; added the canonical published-site URL.
 
 ## What deliberately did not change
 
