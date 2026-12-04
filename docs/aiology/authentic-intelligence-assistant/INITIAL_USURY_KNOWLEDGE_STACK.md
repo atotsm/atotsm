@@ -419,3 +419,5 @@ Further project TAFs will be added as sufficient material becomes available. The
 - [Usurpian Strain](../../usurology/TAFS/USURPIAN_STRAIN_TAF.md)
 - [Usurpia Strain Articulator](../../usurology/TAFS/USURPIA_STRAIN_ARTICULATOR_TAF.md)
 - [The Psychology of Usurpia](../../usurology/TAFS/THE-PSYCHOLOGY-OF-USURPIA_TAF.md)
+
+- [ZIP 07 — Conversation With A Doctor (+ With World)](../../usurology/TAFS/ZIP-07_CONVERSATION-WITH-A-DOCTOR-AND-WORLD_TAF.md)
