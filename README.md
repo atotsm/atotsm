@@ -26,6 +26,12 @@ Run python3 -m http.server 8000 --bind 127.0.0.1 from this directory.
 
 Open http://127.0.0.1:8000 in your browser.
 
+## Current website direction
+
+The homepage now presents atotsm as an independent practice across Usurology, Ikigaiology and Aiology, with four distinct ways to engage. The new direction replaces the superseded 'A Taste of the Social Media' homepage concept.
+
+The first standards-based expert-method review is recorded in `docs/website-audit-v1.md`. It is a desk audit, not a claim of review by named external experts or formal accessibility certification.
+
 ## Version 3 update
 
 V3 builds on the supplied V2 rather than replacing its narrative. It adds:
