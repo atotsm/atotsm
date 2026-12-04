@@ -394,3 +394,12 @@ The next assistant pilot should include tests that go beyond retrieving and summ
 ---
 
 *Sections 8–10 record additional intended uses and architectural significance from the project owner's supplied examples. They clarify the intended design of the framework; they do not independently validate the framework's causal claims or demonstrate that the proposed assistant behaviour has been implemented.*
+
+## 11. Project TAF records
+
+The project-level TAFs are maintained separately from this knowledge-stack map. They provide concise, reusable project descriptions for later website planning while preserving the distinction between owner-supplied information, provisional interpretation and missing source material.
+
+- [ZIP 25 — Usurpian Analogies](../../usurology/TAFS/ZIP-25_USURPIAN_ANALOGIES_TAF.md)
+- [The 7-Dimensional Impact](../../usurology/TAFS/7-DIMENSIONAL_IMPACT_TAF.md)
+
+Further project TAFs will be added as sufficient material becomes available. The knowledge-stack document remains the broader relationship and evaluation map; it is not intended to duplicate every project TAF.
