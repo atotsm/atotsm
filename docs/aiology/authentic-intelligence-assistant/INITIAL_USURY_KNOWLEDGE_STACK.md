@@ -416,3 +416,4 @@ The project-level TAFs are maintained separately from this knowledge-stack map. 
 Further project TAFs will be added as sufficient material becomes available. The knowledge-stack document remains the broader relationship and evaluation map; it is not intended to duplicate every project TAF.
 - [Resistance to Get It — The Cathedral and the Heretic](../../usurology/TAFS/RESISTANCE-TO-GET-IT_TAF.md)
 - [The Productivity Dividend — Green Paper No. 2](../../usurology/TAFS/THE-PRODUCTIVITY-DIVIDEND_TAF.md)
+- [Usurpian Strain](../../usurology/TAFS/USURPIAN_STRAIN_TAF.md)
