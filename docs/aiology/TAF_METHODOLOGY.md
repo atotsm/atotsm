@@ -198,7 +198,74 @@ This makes ZIP 01 a useful initial case for testing the methodology.
 
 **Evidence boundary:** The example's substantive claims about monetary systems, systemic crisis, diagnostic validity, audience benefits and the maturity of the framework are claims made in the supplied project description. Recording the example here does not independently verify those claims. A TAF presentation should preserve the distinction between the project's own claims and independently demonstrated evidence.
 
-## 9. Open questions for the methodology
+
+
+## 11. Second example: ZIP 02 — The Usurpian Myths: Debunked
+
+**Source:** The ZIP 02 internal product brief supplied for this project.
+
+ZIP 02 confirms several recurring elements from ZIP 01:
+
+- a named offering and central proposition;
+- a clear explanation of its purpose;
+- audience archetypes expressed through problem, solution and benefits;
+- concrete components and a description of how they are used;
+- a delivery or monetisation model;
+- collaboration and contribution pathways;
+- a statement of project status.
+
+The three audience archetypes in ZIP 02 — Engaged Diagnostician / Ambassador, Curious & Uneasy, and Aligned Architect / Builder — show that archetypes can evolve as a project moves through a sequence. ZIP 02 is not merely repeating ZIP 01's audience labels: it addresses a different stage of engagement, from initial orientation towards narrative analysis, communication and system design.
+
+### 11.1 What this example adds to the methodology
+
+ZIP 02 introduces two useful optional modules that were not explicit in the first example:
+
+**Strategic role within a wider portfolio**
+- What does this work build upon?
+- What new capability, depth or stage of engagement does it add?
+- How does it relate to other products, resources, methods or learning pathways?
+- Is it an entry point, a follow-on resource, a standalone offering, a bundle component or a foundation for later work?
+
+**Collaboration and contribution pathways**
+- How can users apply the work and provide feedback?
+- How can relevant contributors improve its evidence or quality?
+- Are there routes for sharing, advocacy, financial support or deeper collaboration?
+- What is invited, what is available, and what is merely a future possibility?
+
+These modules should be included when they help the reader understand the work. They are not mandatory for every TAF presentation.
+
+### 11.2 TAF is a core logic with adaptable modules
+
+The first two examples suggest that TAF should not be defined as a rigid sequence of identical headings. It is better understood provisionally as:
+
+1. **A stable orientation core:** identity, proposition, relevance, contents, actual status and an appropriate next step.
+2. **Reader-entry logic:** audience needs or use cases, where useful, expressed without pretending unvalidated archetypes are researched facts.
+3. **Context modules:** strategic role, portfolio relationship, delivery, monetisation, collaboration, contribution, implementation, evidence, risks or development roadmap, selected according to the work.
+4. **An integrity layer:** provenance, claim status, evidence, uncertainty and a clear distinction between what exists, what is planned and what is hypothesised.
+
+The sequence and depth should respond to the artifact's purpose and audience. An internal product brief may need strategic and commercial detail that would be inappropriate or premature on a public-facing product page. A research framework may need methodology and evidence where a practical tool needs instructions and use cases.
+
+### 11.3 Evidence and status caution
+
+The ZIP 02 brief describes the product as published, client-ready and actively maintained, and describes its research as rigorous and evidence-based. These are statements in the supplied brief, not independently verified here. The brief also describes planned or strategic monetisation routes, bundles, workshops and licensing. A TAF presentation must distinguish an existing product and live purchase route from a commercial strategy or future possibility.
+
+This distinction is especially important when the assistant generates TAF material: it must not convert an internal ambition into a public promise, or repeat a maturity claim without checking the underlying project evidence.
+
+### 11.4 Comparison with ZIP 01
+
+| Dimension | ZIP 01 | ZIP 02 |
+|---|---|---|
+| Primary role | Foundational orientation and diagnosis | Follow-on analysis and narrative deconstruction |
+| Reader movement | From unease or curiosity towards a systemic lens | From awareness towards critique, communication and design application |
+| Audience entry | Diagnostician, Communicator, Architect | Engaged Diagnostician / Ambassador, Curious & Uneasy, Aligned Architect / Builder |
+| Core contents | Thesis, prompts and AI guide | Myth analyses, counterarguments, rethinking guidance, AI prompts and guide |
+| Portfolio relationship | Foundational resource | Builds upon ZIP 01 and may sit in a wider product/learning pathway |
+| Additional emphasis | Initial clarity and entry | Strategic role, monetisation, collaboration and contribution |
+| Evidence caution | Framework and systemic claims require substantiation | Claims of rigorous research, client-readiness and active maintenance require substantiation |
+
+This comparison supports the provisional conclusion that TAF has recurring structural logic but must allow project-specific modules and different levels of internal or external detail.
+
+## 12. Open questions for the methodology
 
 - What does the acronym TAF formally stand for, if it has an expanded name?
 - Are there mandatory elements, or is TAF deliberately adaptable?
@@ -209,13 +276,13 @@ This makes ZIP 01 a useful initial case for testing the methodology.
 - What evidence would demonstrate that TAF reduces cognitive effort without oversimplifying?
 - Which parts should be standardised for AI use, and which require human judgement?
 
-## 10. Current status
+## 13. Current status
 
-**Exists:** A provisional structure extracted from one supplied example, a set of attention-aware rules, an initial evaluation hypothesis and a proposed role within the Authentic Intelligence Assistant.
+**Exists:** A provisional structure compared across two supplied examples, a set of attention-aware rules, an initial evaluation hypothesis and a proposed role within the Authentic Intelligence Assistant.
 
 **Does not yet exist:** A complete formal definition, validated effectiveness research, a canonical template or evidence that the method works equally well across different project types and audiences.
 
-**Next step:** Compare the ZIP 01 example with additional TAF-formatted projects supplied by the user. Identify the stable methodology, intentional variations and missing rules before declaring a definitive TAF standard.
+**Next step:** Compare further TAF-formatted projects supplied by the user. Identify the stable methodology, intentional variations and missing rules before declaring a definitive TAF standard.
 
 ---
 
