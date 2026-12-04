@@ -442,3 +442,4 @@ Further project TAFs will be added as sufficient material becomes available. The
 - [Mammon — ZIP 57: You Would Suggest](../../usurology/TAFS/MAMMON_ZIP-57_STORY-OF-THE-TALENTS_YOU-WOULD-SUGGEST.md)
 
 - [Moloch and Hilkiah — You Would Suggest](../../usurology/TAFS/MOLOCH_AND_HILKIAH_YOU-WOULD-SUGGEST.md)
+- [The Usurpian Formula and Erysichthon — You Would Suggest](../../usurology/TAFS/THE_USURPIAN_FORMULA_AND_ERYSICHTHON_YOU-WOULD-SUGGEST.md)
