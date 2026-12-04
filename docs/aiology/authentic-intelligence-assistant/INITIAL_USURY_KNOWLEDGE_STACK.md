@@ -424,3 +424,5 @@ Further project TAFs will be added as sufficient material becomes available. The
 
 - [URT — Usurpian Resilience Therapy](../../usurology/TAFS/URT_USURPIAN_RESILIENCE_THERAPY_TAF.md)
 - [Breath — The Heretic's Shield](../../usurology/TAFS/BREATH_THE-HERETICS-SHIELD_TAF.md)
+
+- [The uGlossary](../../usurology/TAFS/UGLOSSARY_TAF.md)
