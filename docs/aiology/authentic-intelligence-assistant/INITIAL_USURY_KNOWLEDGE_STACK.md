@@ -429,3 +429,4 @@ Further project TAFs will be added as sufficient material becomes available. The
 
 - [uTags](../../usurology/TAFS/UTAGS_TAF.md)
 - [Usurpian Screens](../../usurology/TAFS/USURPIAN_SCREENS_TAF.md)
+- [Usurpian Song and Playlist Generator](../../usurology/TAFS/USURPIAN_SONG_AND_PLAYLIST_GENERATOR_TAF.md)
