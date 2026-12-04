@@ -25,7 +25,7 @@ This keeps the work broad without making the visitor decode a catalogue of every
 | UX researcher / interaction designer | 8.2 | The homepage gives multiple entry points and a simple hierarchy. The project route now states that the first step is a paid conversation and explains what is agreed before work begins. |
 | Editorial and content designer | 7.8 | The copy is more restrained and navigable. Some coined terms still need plain-language explanations and examples. |
 | Conversion and offer strategist | 7.8 | The €35 call is clear and links to the existing Gumroad product. Support is explained through the free product's optional contribution. Commissioning now has an explicit paid first step and a written-scope explanation. |
-| Accessibility specialist | 8.0 | Contrast and keyboard-navigation corrections have been made in the current branch. This is not a WCAG conformance claim; screen-reader, zoom, keyboard-only and assistive-technology testing remain outstanding. |
+| Accessibility specialist | 8.0 | Contrast and keyboard-navigation corrections have been made in the current branch. Static contrast calculations for the principal text combinations now clear WCAG AA thresholds: body text on parchment 5.01:1, small muted labels 4.76–5.55:1, parchment on charcoal 11.86:1, and amber on charcoal 7.11:1. The large display accent is 3.81:1 and is used only at large-heading size. This is not a WCAG conformance claim; screen-reader, zoom, keyboard-only and assistive-technology testing remain outstanding. |
 | Technical SEO specialist | 7.8 | Title, description, canonical URL and Open Graph metadata are present. A favicon, sitemap, robots policy and page-specific metadata should follow as the site expands. |
 | Web performance / engineering reviewer | 9.0 | Lightweight static HTML/CSS/JS, no framework, no remote font dependency and no tracking scripts. The mobile navigation includes a no-JavaScript fallback. Production deployment checks remain outstanding. |
 | Privacy and trust reviewer | 9.0 | No forms, trackers or analytics are introduced. External links use safe new-tab attributes. A concise privacy notice should be added if analytics, forms, mailing lists or other data collection are introduced. |
@@ -43,6 +43,8 @@ This keeps the work broad without making the visitor decode a catalogue of every
 8. Clarified that the existing free Gumroad resource supports optional contributions, and that support does not buy a call, project work or privileged access.
 9. Preserved the distinction between independent support and commissioned collaboration.
 10. Kept project descriptions cautious and status-aware.
+11. Removed the superseded homepage's unused CSS and JavaScript from the active branch; their prior versions remain recoverable in Git history.
+12. Added a dedicated project-conversation route with a paid first step and a written scope checkpoint.
 
 ## Remaining issues before calling the site mature
 
