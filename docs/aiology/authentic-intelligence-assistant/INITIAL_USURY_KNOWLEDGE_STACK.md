@@ -417,3 +417,4 @@ Further project TAFs will be added as sufficient material becomes available. The
 - [Resistance to Get It — The Cathedral and the Heretic](../../usurology/TAFS/RESISTANCE-TO-GET-IT_TAF.md)
 - [The Productivity Dividend — Green Paper No. 2](../../usurology/TAFS/THE-PRODUCTIVITY-DIVIDEND_TAF.md)
 - [Usurpian Strain](../../usurology/TAFS/USURPIAN_STRAIN_TAF.md)
+- [Usurpia Strain Articulator](../../usurology/TAFS/USURPIA_STRAIN_ARTICULATOR_TAF.md)
