@@ -437,3 +437,6 @@ Further project TAFs will be added as sufficient material becomes available. The
 
 - [PRS 2-Loop Presentation Method](../../usurology/TAFS/PRS_2_LOOP_PRESENTATION_METHOD_TAF.md)
 - [PRS 2-Loop Presentation Method — You Would Suggest](../../usurology/TAFS/PRS_2_LOOP_PRESENTATION_METHOD_YOU-WOULD-SUGGEST.md)
+
+- [Mammon — ZIP 57: Story of the Talents for Christians: Seeing Mammon's Grip](../../usurology/TAFS/MAMMON_ZIP-57_STORY-OF-THE-TALENTS_TAF.md)
+- [Mammon — ZIP 57: You Would Suggest](../../usurology/TAFS/MAMMON_ZIP-57_STORY-OF-THE-TALENTS_YOU-WOULD-SUGGEST.md)
