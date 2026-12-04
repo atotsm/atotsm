@@ -443,3 +443,4 @@ Further project TAFs will be added as sufficient material becomes available. The
 
 - [Moloch and Hilkiah — You Would Suggest](../../usurology/TAFS/MOLOCH_AND_HILKIAH_YOU-WOULD-SUGGEST.md)
 - [The Usurpian Formula and Erysichthon — You Would Suggest](../../usurology/TAFS/THE_USURPIAN_FORMULA_AND_ERYSICHTHON_YOU-WOULD-SUGGEST.md)
+- [Something on The Reset and/or Transition — You Would Suggest](../../usurology/TAFS/SOMETHING_ON_THE_RESET_AND_OR_TRANSITION_YOU-WOULD-SUGGEST.md)
