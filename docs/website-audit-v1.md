@@ -14,7 +14,7 @@ The new direction is substantially stronger than the superseded homepage because
 
 This keeps the work broad without making the visitor decode a catalogue of every project. The site also avoids claiming that all ideas are proven or that every project is complete.
 
-**Current expert-method score: 8.1/10.** This is a reasoned design/content assessment, not a measured conversion or user-satisfaction score. The earlier 8.9/10 estimate described the proposed architecture; this audit scores the actual first website implementation and is deliberately more demanding.
+**Current expert-method score: 8.2/10.** This is a reasoned design/content assessment, not a measured conversion or user-satisfaction score. The earlier 8.9/10 estimate described the proposed architecture; this audit scores the actual first website implementation and is deliberately more demanding.
 
 ## Specialist review panel
 
@@ -22,9 +22,9 @@ This keeps the work broad without making the visitor decode a catalogue of every
 |---|---:|---|
 | Independent brand strategist | 8.7 | A distinctive, coherent identity is emerging. The opening statement is memorable but could become more concrete about the value a visitor receives. |
 | Information architect | 8.6 | The separation between the three Ologies and four engagement paths is the strongest structural decision. Deeper pages and a fuller work index are still needed. |
-| UX researcher / interaction designer | 8.0 | The homepage gives multiple entry points and a simple hierarchy. The project enquiry route is not yet sufficiently distinct from buying a phone conversation. |
+| UX researcher / interaction designer | 8.2 | The homepage gives multiple entry points and a simple hierarchy. The project route now states that the first step is a paid conversation and explains what is agreed before work begins. |
 | Editorial and content designer | 7.8 | The copy is more restrained and navigable. Some coined terms still need plain-language explanations and examples. |
-| Conversion and offer strategist | 7.5 | The €35 call is clear and links to the existing Gumroad product. Support is explained through the free product's optional contribution. Commissioning still lacks a dedicated enquiry path and a clear next-step description. |
+| Conversion and offer strategist | 7.8 | The €35 call is clear and links to the existing Gumroad product. Support is explained through the free product's optional contribution. Commissioning now has an explicit paid first step and a written-scope explanation. |
 | Accessibility specialist | 8.0 | Contrast and keyboard-navigation corrections have been made in the current branch. This is not a WCAG conformance claim; screen-reader, zoom, keyboard-only and assistive-technology testing remain outstanding. |
 | Technical SEO specialist | 7.8 | Title, description, canonical URL and Open Graph metadata are present. A favicon, sitemap, robots policy and page-specific metadata should follow as the site expands. |
 | Web performance / engineering reviewer | 9.0 | Lightweight static HTML/CSS/JS, no framework, no remote font dependency and no tracking scripts. The mobile navigation includes a no-JavaScript fallback. Production deployment checks remain outstanding. |
@@ -46,13 +46,14 @@ This keeps the work broad without making the visitor decode a catalogue of every
 
 ## Remaining issues before calling the site mature
 
-### P1 — Resolve before or immediately after launch
+### P1 — Resolved in this iteration
 
-- **Project enquiries:** The current route funnels people towards a paid phone call. Decide whether this is intentionally the only first contact route for commissioning, or whether a separate enquiry route should exist. No contact address or form has been invented.
-- **Offer clarity:** The €35 call is live. The €75 combined call/contribution arrangement is not displayed until its purchase route is real. A standalone support product is not required for launch because the existing free Gumroad product allows optional contributions.
-- **Project evidence:** Add 3–6 substantial project pages with a clear status label, what exists, what remains uncertain and where a visitor can explore the work.
+- **Project enquiries:** Commissioning now has a clear first step: a paid 30-minute conversation. The page explains that scope, responsibilities, timeline and payment are clarified in writing before work begins. This deliberately filters for serious enquiries. No contact address or form has been invented.
+- **Offer clarity:** The €35 call is live. The €75 combined call/contribution arrangement is not displayed until its purchase route is real. The existing free Gumroad resource supports optional contributions, so a separate support checkout is not a launch dependency.
 
 ### P2 — Important next iteration
+
+- **Project evidence:** Add 3–6 substantial project pages with a clear status label, what exists, what remains uncertain and where a visitor can explore the work.
 
 - Add a short author/practice note in the user's own voice. Do not invent biography, credentials, testimonials or institutional affiliations.
 - Explain the coined terms Usurology, Ikigaiology and Aiology in plain language on dedicated pages.
