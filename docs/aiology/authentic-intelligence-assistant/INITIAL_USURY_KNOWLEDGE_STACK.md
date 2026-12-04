@@ -421,3 +421,6 @@ Further project TAFs will be added as sufficient material becomes available. The
 - [The Psychology of Usurpia](../../usurology/TAFS/THE-PSYCHOLOGY-OF-USURPIA_TAF.md)
 
 - [ZIP 07 — Conversation With A Doctor (+ With World)](../../usurology/TAFS/ZIP-07_CONVERSATION-WITH-A-DOCTOR-AND-WORLD_TAF.md)
+
+- [URT — Usurpian Resilience Therapy](../../usurology/TAFS/URT_USURPIAN_RESILIENCE_THERAPY_TAF.md)
+- [Breath — The Heretic's Shield](../../usurology/TAFS/BREATH_THE-HERETICS-SHIELD_TAF.md)
