@@ -434,3 +434,6 @@ Further project TAFs will be added as sufficient material becomes available. The
 
 - [The Project Booster Rocket](../../usurology/TAFS/THE-PROJECT-BOOSTER-ROCKET_TAF.md)
 - [The Project Booster Rocket — You Would Suggest](../../usurology/TAFS/THE-PROJECT-BOOSTER-ROCKET_YOU-WOULD-SUGGEST.md)
+
+- [PRS 2-Loop Presentation Method](../../usurology/TAFS/PRS_2_LOOP_PRESENTATION_METHOD_TAF.md)
+- [PRS 2-Loop Presentation Method — You Would Suggest](../../usurology/TAFS/PRS_2_LOOP_PRESENTATION_METHOD_YOU-WOULD-SUGGEST.md)
