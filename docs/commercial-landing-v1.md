@@ -18,6 +18,9 @@
 - Clarified that launch contributions are one-time only.
 - Added responsive styling for the service and engagement sections.
 - Aligned the browser title, search description and social-sharing metadata with the independent research, ideas and development positioning; added the canonical published-site URL.
+- Linked the existing public €35 Gumroad conversation product after verifying the product page and its 30-minute phone format; the page states that an appointment can be chosen after purchase.
+- Linked the confirmed atotsm Substack publication from the publications section.
+- Kept the €75 variant, project enquiry and one-time contribution unlinked because no matching live destinations have been verified or created.
 
 ## What deliberately did not change
 
