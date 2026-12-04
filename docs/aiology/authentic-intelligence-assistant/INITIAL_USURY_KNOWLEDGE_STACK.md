@@ -402,5 +402,10 @@ The project-level TAFs are maintained separately from this knowledge-stack map. 
 - [ZIP 25 — Usurpian Analogies](../../usurology/TAFS/ZIP-25_USURPIAN_ANALOGIES_TAF.md)
 - [The 7-Dimensional Impact](../../usurology/TAFS/7-DIMENSIONAL_IMPACT_TAF.md)
 - [Usurpian Mythologies](../../usurology/TAFS/USURPIAN_MYTHOLOGIES_TAF.md)
+- [ZIP 01 — The Usurpian Lens](../../usurology/TAFS/ZIP-01_THE-USURPIAN-LENS_TAF.md)
+- [ZIP 02 — The Usurpian Myths — Debunked](../../usurology/TAFS/ZIP-02_USURPIAN-MYTHS-DEBUNKED_TAF.md)
+- [The Paradigms & Flux](../../usurology/TAFS/THE-PARADIGMS-AND-FLUX_TAF.md)
+- [Emergineering](../../usurology/TAFS/EMERGINEERING_TAF.md)
+- [Usurpian Fallacies and Myths](../../usurology/TAFS/USURPIAN_FALLACIES_AND_MYTHS_TAF.md)
 
 Further project TAFs will be added as sufficient material becomes available. The knowledge-stack document remains the broader relationship and evaluation map; it is not intended to duplicate every project TAF.
