@@ -405,6 +405,8 @@ The project-level TAFs are maintained separately from this knowledge-stack map. 
 - [Ppppp — The P-Sequence](../../usurology/TAFS/PPPPP_THE-P-SEQUENCE_TAF.md)
 - [The Proof Methodology — The Asymmetric Induction Protocol](../../usurology/TAFS/THE-PROOF-METHODOLOGY_TAF.md)
 - [The Moral Mutilator Knob](../../usurology/TAFS/MORAL_MUTILATOR_KNOB_TAF.md)
+- [ZIP 08 — Intergenerational Betrayal or Opportunity](../../usurology/TAFS/ZIP-08_INTERGENERATIONAL_BETRAYAL-OR-OPPORTUNITY_TAF.md)
+- [ZIP 11 — Thread The Needle](../../usurology/TAFS/ZIP-11_THREAD-THE-NEEDLE_TAF.md)
 - [ZIP 01 — The Usurpian Lens](../../usurology/TAFS/ZIP-01_THE-USURPIAN-LENS_TAF.md)
 - [ZIP 02 — The Usurpian Myths — Debunked](../../usurology/TAFS/ZIP-02_USURPIAN-MYTHS-DEBUNKED_TAF.md)
 - [The Paradigms & Flux](../../usurology/TAFS/THE-PARADIGMS-AND-FLUX_TAF.md)
