@@ -286,4 +286,4 @@ This comparison supports the provisional conclusion that TAF has recurring struc
 
 ---
 
-*This document records a provisional methodology derived from one example. It should evolve through comparison with further authentic TAF material and reader testing.*
+*This document records a provisional methodology compared across two supplied examples. It should evolve through comparison with further authentic TAF material and reader testing.*
