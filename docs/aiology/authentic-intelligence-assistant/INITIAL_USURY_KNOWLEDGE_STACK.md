@@ -448,3 +448,4 @@ Further project TAFs will be added as sufficient material becomes available. The
 - [The Abrahamic Knot — You Would Suggest](../../usurology/TAFS/THE_ABRAHAMIC_KNOT_YOU-WOULD-SUGGEST.md)
 - [Money is Thermodynamics — You Would Suggest](../../usurology/TAFS/MONEY_IS_THERMODYNAMICS_YOU-WOULD-SUGGEST.md)
 - [SCHULD (Third Edition) — You Would Suggest](../../usurology/TAFS/SCHULD_THIRD_EDITION_YOU-WOULD-SUGGEST.md)
+- [Usurpian Courts — You Would Suggest](../../usurology/TAFS/USURPIAN_COURTS_YOU-WOULD-SUGGEST.md)
