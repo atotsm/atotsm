@@ -414,3 +414,4 @@ The project-level TAFs are maintained separately from this knowledge-stack map. 
 - [Usurpian Fallacies and Myths](../../usurology/TAFS/USURPIAN_FALLACIES_AND_MYTHS_TAF.md)
 
 Further project TAFs will be added as sufficient material becomes available. The knowledge-stack document remains the broader relationship and evaluation map; it is not intended to duplicate every project TAF.
+- [Resistance to Get It — The Cathedral and the Heretic](../../usurology/TAFS/RESISTANCE-TO-GET-IT_TAF.md)
