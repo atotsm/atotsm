@@ -223,6 +223,202 @@ These should remain open work rather than be filled with invented detail.
 
 **Charter of Charters** is a cross-disciplinary initiative designed to bring together field-specific perspectives on the possibility that usury is a root cause or structural force behind problems across society. Through individual charters, contributors can articulate what they see in their own fields; an overarching charter then makes the connections, convergences and disagreements between those fields visible. The initiative is intended to help people move beyond isolated explanations, encourage informed dialogue and develop a more integrated research agenda. Its credibility depends on transparent attribution, genuine contributor consent, rigorous evidence and a clear distinction between independent agreement and the project's own synthesis.
 
+
+## 13. Recommended operating model: a segment of the wider work
+
+Treat **Charter of Charters** as a distinct deployment segment of the wider Usurology and Authentic Intelligence Assistant work, not as a separate replacement for the underlying research.
+
+It has three connected layers:
+
+1. **Knowledge layer:** the assistant has access to source-grounded Usurological concepts, claims, definitions, evidence and project relationships. This is the foundation that helps it recognise relevant discussions without improvising.
+2. **Engagement layer:** the assistant helps the owner interpret LinkedIn conversations, identify useful connections, formulate thoughtful replies and decide whether a charter invitation is appropriate.
+3. **Charter layer:** field-specific charters and the overarching Charter of Charters provide a public, inspectable destination where the proposed connections, contributors, evidence and disagreements can be examined.
+
+The charter should not become a shortcut around the research. It is a public-facing synthesis and invitation into the research.
+
+## 14. Recommended workflow with a human on LinkedIn
+
+The intended interaction is human-to-human, supported by an AI system. The AI should help the owner prepare and reason; it should not pretend to be the human participant or independently manufacture relationships.
+
+A recommended workflow:
+
+1. **Find a relevant conversation.** The owner or an authorised, policy-compliant workflow brings a public LinkedIn post or comment to the assistant.
+2. **Read before reacting.** The assistant summarises the person's actual point, identifies their field and distinguishes explicit claims from possible implications.
+3. **Check the knowledge base.** It retrieves the relevant Usurology material and any field-specific charter or evidence already available. If there is no source-grounded connection, it says so.
+4. **Map the possible connection.** It explains the proposed link to usury, the mechanism involved, the other fields that may be relevant and the uncertainty or counter-explanations.
+5. **Choose the right response.** The assistant recommends one of three outcomes:
+   - **Engage only:** make a useful contribution without mentioning a charter.
+   - **Engage and invite:** make a useful contribution and offer a relevant field charter.
+   - **Do not engage:** the connection is too weak, the context is unsuitable, or the response would be intrusive.
+6. **Draft in the owner's voice.** The assistant produces a concise, context-specific draft and identifies any factual claims that need checking.
+7. **Human review.** The owner checks accuracy, tone, relevance, disclosure and whether the comment genuinely adds value.
+8. **Publish and participate.** The owner posts through their own account and remains responsible for the subsequent conversation. The assistant can help prepare replies and follow-up research.
+9. **Learn from the interaction.** With appropriate care, record the question raised, the source used, the connection proposed, the person's response and any correction or new research lead.
+
+Do not turn this into automated mass commenting, scraping, unsolicited direct messaging or repetitive promotional outreach. Before implementing any automation, check the current LinkedIn terms and permitted product interfaces. Prefer owner-selected conversations and human-approved publication. Do not collect or retain personal information that is unnecessary for the research.
+
+## 15. Use a staged invitation, not a hard sell
+
+The project should earn the invitation through the quality of the interaction.
+
+A useful progression is:
+
+- **Stage A — Recognition:** show that the assistant understood the person's specific observation.
+- **Stage B — Connection:** introduce one relevant cross-disciplinary connection, clearly labelled as a question or hypothesis where appropriate.
+- **Stage C — Resource:** offer the relevant field charter only if it helps the person explore the connection.
+- **Stage D — Participation:** invite correction, critique or contribution only when there is a genuine reason and a clear process for doing so.
+
+A person should be able to benefit from the exchange without clicking a link, agreeing with the thesis, signing a charter or becoming a contributor.
+
+The assistant should avoid generic hooks such as “This proves usury is the root cause.” A better opening identifies the mechanism the person has described and asks whether a wider connection is worth investigating.
+
+## 16. Build one repeatable charter template
+
+Before creating many field charters, establish a common template. This makes them comparable without forcing them to reach identical conclusions.
+
+A proposed template for each field charter:
+
+1. **Field and scope:** what discipline, profession or domain is covered, and what is outside scope.
+2. **Problem statement:** the concrete problem being examined, expressed in the field's own language.
+3. **Contributor perspectives:** named contributions with role, affiliation where relevant, date, exact scope of endorsement and consent status.
+4. **Proposed usury connection:** the specific mechanism or relationship being proposed; do not rely on the word alone.
+5. **Evidence and references:** primary sources, research, data, examples and their limitations.
+6. **Causal map:** the steps connecting the proposed structural mechanism to the field-level outcome.
+7. **Alternative explanations:** competing causes, qualifications and evidence that may challenge the thesis.
+8. **Points of agreement and disagreement:** what contributors share and where they differ.
+9. **Open questions:** what needs further research.
+10. **Revision history:** changes, corrections, new evidence and contributor review.
+
+The overarching Charter of Charters should then include a map of the field charters, cross-field relationships, areas of convergence, unresolved tensions and an explanation of how the synthesis was produced.
+
+## 17. Start with a pilot, not a large collection
+
+Recommended sequence:
+
+**Pilot 1 — Prove the interaction.**
+- Select a small number of real LinkedIn discussions that the owner considers relevant.
+- Use the assistant to analyse and draft; the owner reviews and posts.
+- Observe whether the response creates a substantive conversation rather than merely generating clicks.
+- Record where the assistant misreads the person, overstates a connection or lacks evidence.
+
+**Pilot 2 — Prove one field charter.**
+- Choose one field where there is sufficient source material and a plausible route to genuine contributors.
+- Build one field charter using the common template.
+- Separate owner-authored analysis, contributor statements and independently sourced evidence.
+- Invite informed criticism as well as support.
+
+**Pilot 3 — Test a cross-field connection.**
+- Add a second field only when there is enough material to make a meaningful comparison.
+- Map at least one proposed connection between the fields.
+- Check whether the mechanism is genuinely shared or merely described with similar language.
+- Publish the connection with its evidence, uncertainty and counterarguments visible.
+
+**Pilot 4 — Assemble the Charter of Charters.**
+- Once multiple field charters have substance, create the overarching synthesis.
+- Make the route between fields easy to navigate.
+- Explain the method and the status of each contribution.
+- Keep the synthesis revisable as evidence and contributors change.
+
+This sequence reduces the risk of launching a visually impressive umbrella charter before the underlying field work exists.
+
+## 18. Research integrity and evidence architecture
+
+For every important statement, the project should be able to answer: **Who says this, exactly what do they say, what supports it, and what is our interpretation?**
+
+Maintain separate records for:
+
+- **Source claim:** a statement made in a cited source.
+- **Contributor position:** what a named contributor has explicitly endorsed.
+- **Owner's thesis:** the project's own argument about the relationship to usury.
+- **Assistant synthesis:** a connection proposed by the AI, with source references and uncertainty.
+- **Independent evidence:** material that supports, qualifies or contradicts the claim.
+- **Open hypothesis:** a proposition that has not yet been established.
+
+For a proposed causal chain, record each link separately. For example:
+
+structural arrangement → mechanism → field-level effect → wider consequence
+
+Each arrow needs its own support. A plausible chain is not automatically a demonstrated chain.
+
+Do not count several people repeating the same source as independent confirmation. Record whether perspectives are genuinely independent, whether contributors have collaborated, and whether they are relying on a shared body of literature.
+
+The assistant should be able to retrieve the exact passage or source behind a contribution and should say when it cannot. Corrections should be traceable rather than silently overwritten.
+
+## 19. Governance, consent and reputational safeguards
+
+Before inviting contributions, decide and publish:
+
+- who owns and edits the charter;
+- who can contribute and on what terms;
+- how contributors approve quotations, names, affiliations and biographies;
+- whether a contribution is an endorsement, an interview, a commentary or a critical response;
+- how conflicts of interest are disclosed;
+- how corrections, withdrawal requests and disagreements are handled;
+- whether the charter is open for revision and how versions are recorded;
+- what happens if a contributor later disagrees with the synthesis.
+
+A signature should mean only what the signatory has explicitly agreed to. Do not imply that signing endorses every statement in every field charter unless that is exactly what the signatory has accepted.
+
+Avoid using institutional logos, academic titles or affiliations in a way that suggests institutional endorsement without permission. Do not imply peer review, academic consensus or formal institutional status unless those conditions have been met.
+
+The project should be willing to publish a well-founded objection. An initiative that can represent criticism fairly is more credible than one that displays only confirming voices.
+
+## 20. Academic value: make the method part of the contribution
+
+The academic value need not depend solely on persuading people of the central thesis. The project can also make a methodological contribution by documenting how it:
+
+- identifies and compares claims across disciplines;
+- distinguishes independent convergence from curatorial synthesis;
+- traces proposed causal mechanisms;
+- evaluates evidence and alternative explanations;
+- preserves contributor provenance and disagreement;
+- uses an AI assistant to support, rather than replace, human research and judgement.
+
+Keep a research log of the questions, selection criteria, sources, revisions, contributor permissions, analytical decisions and limitations. This will make it easier to explain what the owner actually did and to develop the work into a defensible research proposal, paper or other academic output.
+
+The owner should not overstate academic standing in advance. The stronger route is to produce a transparent body of work that can be examined, criticised, cited and improved.
+
+## 21. Success criteria: measure understanding, not just attention
+
+Do not define success only by LinkedIn impressions, comments, clicks, signatures or the number of charters.
+
+More meaningful indicators include:
+
+- whether a person can accurately explain the connection being proposed;
+- whether they can distinguish evidence from interpretation;
+- whether a field expert finds the representation fair;
+- whether a contributor's position is accurately attributed;
+- whether a cross-field connection survives critical examination;
+- whether the project generates better research questions or collaborations;
+- whether the assistant becomes more accurate through documented corrections;
+- whether readers can navigate from a local problem to the wider map without being pushed into a predetermined conclusion.
+
+Track negative and inconclusive results too. If a proposed connection does not hold up, record that finding and revise the map.
+
+## 22. Decisions still required from the project owner
+
+The following are design decisions, not facts to be guessed by the assistant:
+
+- Which field should be the first pilot, and why?
+- What minimum evidence is required before a field charter is published?
+- Are charters intended to be signed declarations, curated collections of expert positions, research statements, or a clearly defined combination?
+- Does the owner invite contributors to endorse a shared statement, or invite them to write their own field-specific position?
+- What does the overarching charter ask a signatory to agree to?
+- How are contributors selected, reviewed and represented?
+- What is the public correction and withdrawal process?
+- What level of AI involvement should be disclosed in LinkedIn interactions and in the published research?
+- What is the first concrete academic output: a research note, working paper, literature map, conference proposal or another format?
+
+Until these decisions are made, use provisional language and do not imply that the charter already has a settled governance model.
+
+## 23. Recommended guiding principle
+
+**Meet people in the field where they are; understand what they actually see; show a connection only where it can be responsibly made; invite them to inspect the wider picture; and let the evidence, not the architecture of the campaign, determine what the project can claim.**
+
+---
+
+*Sections 13–23 are strategic recommendations for developing the project from the owner's description. They are not claims that the workflow, charter network, contributor base or academic recognition already exists. The owner remains the decision-maker; recommendations should be tested and revised through the pilot.*
+
 ---
 
 *This is a provisional conversational guide, not the completed charter, a list of confirmed contributors, or evidence that cross-disciplinary expert consensus already exists. The project owner's description is the source for the intended purpose and architecture; implementation details and supporting material remain to be developed.*
