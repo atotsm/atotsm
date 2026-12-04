@@ -247,7 +247,15 @@ The phases are provisional and may change as source material and technical const
 - What is the smallest useful interface for shaping large bodies of material?
 - Which parts of the method are genuinely generalisable, and which depend on the particular person or practice?
 
-## 14. Current status and evidence boundary
+## 14. TAF as a recurring presentation methodology
+
+The project will use TAF as a reusable methodology for presenting substantial bodies of work in an attention-aware way. Its purpose is to reduce avoidable cognitive effort and help readers recognise relevant points of entry without requiring them to read everything.
+
+The provisional methodology is documented separately in [`docs/aiology/TAF_METHODOLOGY.md`](../TAF_METHODOLOGY.md). It is based initially on the supplied ZIP 01 example and is not yet a validated or final standard.
+
+The assistant should eventually be able to apply TAF to project material while preserving source provenance and distinguishing confirmed information from hypotheses, AI suggestions and missing evidence. It must not invent audience research, benefits, proof, project maturity or available offers merely to fill a template.
+
+## 15. Current status and evidence boundary
 
 **Current status:** Project concept and initial charter documented.
 
