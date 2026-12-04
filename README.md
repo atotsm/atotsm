@@ -28,6 +28,7 @@ The public homepage is a lightweight static site:
 - `index.html` — current homepage.
 - `docs/website-audit-v1.md` — standards-based expert-method desk audit and remaining validation work.
 - `docs/aiology/authentic-intelligence-assistant/PROJECT_CHARTER.md` — project charter for the Authentic Intelligence Assistant, including its applied and generalisable development tracks.
+- `docs/aiology/TAF_METHODOLOGY.md` — provisional TAF methodology for attention-aware project presentations, extracted from the supplied ZIP 01 example.
 
 ## Local development
 
