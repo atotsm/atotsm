@@ -59,7 +59,7 @@ The PRS 2-Loop can serve as an organising map:
 - then identify what needs diagnosing;
 - then select the relevant analytical or architectural tools.
 
-Do not call it a “Grand Unified Theory” or imply that it replaces the detailed work of those tools. It is a coordinating presentation framework.
+The owner positions it as the **“Grand Unified Theory of Intervention”** and the Mainframe for the wider body of work. That phrase can be used as an expressive description of its intended central role, but should not imply that it is an empirically validated universal theory or that it replaces the detailed work of the component tools.
 
 ## Why suggest it
 
@@ -134,3 +134,72 @@ These are possible connections, not a mandatory sequence. Choose only the tools 
 ---
 
 *This guide is based on the project owner's supplied conversational framing. The framework's detailed mechanics, original visual, case studies and evidence base remain to be added from source material.*
+
+
+## The Mainframe: the two loops of Problem, Reaction, Solution
+
+The owner describes the PRS 2-Loop as the central “You Are Here” map for the wider Scriptorium / atotsm body of work. Its purpose is to make the overall architecture understandable before a visitor encounters the many individual projects.
+
+### Loop 1 — The Usurpian Loop: the cycle of palliative care
+
+1. **Perceived Problem:** a visible, painful symptom of a deeper system. Examples supplied include debt, expensive healthcare, burnout, political polarisation and climate change.
+2. **Systemic Reaction:** a pre-packaged or “common-sense” response that, in the framework's interpretation, preserves the foundational rules of the existing system while appearing to address the symptom.
+3. **Flawed Solution:** an intervention that may soothe the symptom temporarily but leaves the generating architecture intact—or strengthens it.
+
+The owner's examples include financial-literacy programmes, increasingly complex insurance schemes, corporate wellness apps, partisan blame and growth-dependent green technology. Treat these as cases to examine, not as proof that all such interventions fail.
+
+The **meta-problem** is that a proposed solution can become part of the problem: the response may add complexity, dependency or entrenchment. The owner calls this dynamic **uSlippage**. Its exact definition and mechanics should be taken from the project's source material when available.
+
+### Loop 2 — The Sovereign Loop: the path of root-cause analysis
+
+1. **Real Problem:** identify the deeper architecture said to generate the symptoms. The owner's proposed answer is the **debt engine**—the creation of money as interest-bearing debt, which the framework argues produces scarcity, competition and a grow-or-die imperative.
+2. **Sovereign Reaction:** refuse to accept the system's pre-packaged reactions; examine the architecture and keep asking why. **The Lens** is identified as the principal diagnostic method at this stage.
+3. **Generative Solution:** build alternatives based on different first principles rather than merely selecting another isolated policy. The owner calls the transition **Quiet Exodus** and names **Yutho**, **The Merit Economy**, **3 in 1 CC**, **URT** and **The Sovereign Way** as associated projects or practices.
+
+These are the owner's proposed diagnosis and transition architecture. Do not present the debt-engine thesis as the established root cause of every listed crisis, or the named alternatives as completed and proven solutions. Explain the mechanism, evidence, status and open questions for each case.
+
+### How the wider project collection is placed
+
+**Diagnostic tools — under the Usurpian Loop**
+- **The Lens:** see and examine the deeper problem.
+- **Usurpian Fallacies & Myths:** examine narratives and reasoning shaping systemic reactions.
+- **The Moral Mutilator Project / Knob:** examine proposed psychological and moral costs associated with participation in or adaptation to the system.
+
+**Action and transition tools — under the Sovereign Loop**
+- **The Sovereign Way:** personal philosophy for making a sovereign response possible.
+- **Yutho, The Merit Economy and 3 in 1 CC:** alternative-system or architectural projects; their detailed designs and maturity need to be documented separately.
+- **URT:** a resilience practice intended to support people navigating change; do not present it as a clinically validated treatment.
+
+These are the owner's initial groupings, not an exhaustive taxonomy. A project may contribute to more than one stage.
+
+### Suggested visual direction
+
+The owner's intended contrast is:
+- Usurpian Loop: a closed, self-reinforcing circle, in muted grey.
+- Sovereign Loop: an upward-opening spiral, in living green.
+
+The visual should make the difference between repetition and generative movement legible without implying that complex social problems have one cause or that the Sovereign Loop guarantees success.
+
+## Mainframe introduction — draft language
+
+> “Why do our best efforts to solve major problems so often leave the underlying problem in place—or sometimes make it worse?
+>
+> The PRS 2-Loop offers a way to examine that question. PRS means Problem–Reaction–Solution. In the Usurpian Loop, we identify a visible problem, react through the assumptions and options supplied by the existing system, and arrive at a solution that may manage the symptom while reinforcing the conditions behind it.
+>
+> The Sovereign Loop asks us to pause, examine the architecture generating the problem, and develop alternatives from different first principles. The point is not to reject every existing solution. It is to understand what a response actually changes, what it leaves untouched, and whether it moves us towards a more generative arrangement.”
+
+## Conversational safeguards
+
+- Do not use “99%” as a statistic; it is rhetorical wording unless supported by a defined dataset and method.
+- Do not assert that every mainstream intervention is a band-aid or that every policy backfires.
+- Attribute the debt-engine explanation and “guarantees scarcity” proposition to the project's thesis unless independently established for the case.
+- Avoid treating “palliative care” as a literal medical comparison.
+- Do not imply that activism, voting or policy work is pointless.
+- Do not blame individuals for being unable to exit structural conditions.
+- Do not promise that the Sovereign Loop automatically yields a feasible alternative.
+- When someone is frustrated, validate the experience without declaring the framework's explanation proven.
+
+## Source note
+
+The owner supplied the title **“Two Fold problem reaction solution”** and a Notion link. The page itself could not be retrieved through the available access route in this update; this expanded guide is based on the detailed text pasted in the conversation. The relationship between the earlier inventory label **“2-fold PRS”** and the current **“PRS 2-Loop Presentation Method”** is likely, but the canonical naming should be confirmed from the original page. The pasted text spells the alternative-system project “Yhuto” once; existing project context uses “Yutho”, retained provisionally here.
+
