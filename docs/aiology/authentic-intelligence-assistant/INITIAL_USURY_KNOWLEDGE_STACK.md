@@ -426,3 +426,5 @@ Further project TAFs will be added as sufficient material becomes available. The
 - [Breath — The Heretic's Shield](../../usurology/TAFS/BREATH_THE-HERETICS-SHIELD_TAF.md)
 
 - [The uGlossary](../../usurology/TAFS/UGLOSSARY_TAF.md)
+
+- [uTags](../../usurology/TAFS/UTAGS_TAF.md)
