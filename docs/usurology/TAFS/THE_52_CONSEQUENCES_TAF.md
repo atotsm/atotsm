@@ -413,45 +413,31 @@ The library should eventually make it possible to navigate:
 - from a proposed mechanism to relevant counter-evidence;
 - from diagnosis to the proposed alternatives in Act V.
 
-## 11. Current status
+## 11. Current status and next development
 
 ### Established by the starting brief
 - The project name and alternative titles.
-- The five-Act structure.
-- The 52 essay titles and their order.
+- The five-Act structure and domain descriptions.
+- The 52 proposed essay titles and their order.
 - The supplied core descriptions.
-- The supplied “Defenders” rosters and explicit “via”, “indirect” and “adversarially” notes.
-- The supplied  as written.
+- The supplied “Defenders” reference rosters and explicit “via”, “indirect” and “adversarially” notes.
 - The owner's high-level framing and intended direction.
 
-### Not established by the supplied brief
-- Whether any of the 52 essays has been drafted or published.
-- The full definitions of  and .
-- The master rosters behind those identifiers.
-- Full bibliographies or primary source passages.
-- Whether each named reference directly supports the associated core claim.
-- The detailed argument, derivation and evidence behind each essay.
-- The status of each project term and whether it has a canonical definition elsewhere.
-- The selected pilot essays, publication schedule and review process.
+### Not yet created
+- The 52 essays themselves.
+- The detailed arguments, research, sources, evidence and counterarguments for each essay.
+- The final publication sequence, schedule and presentation.
 
-### Source material needed next
-- Existing drafts, notes, source documents and research files for the 52 essays.
-- The .
-- The authoritative Defenders/reference rosters.
-- Bibliographies and source passages for each essay.
-- The owner's definitions for the terms listed in Section 6.
-- Any existing Sovereign Library navigation or publication plan.
-
-Do not invent missing research, source attributions, definitions, project status or publication dates. Use explicit placeholders until the underlying material is located.
+This is not a retrieval backlog. The outline is the starting framework from which the essays will be created. Do not describe absent essays, drafts or dossiers as missing files that need to be recovered.
 
 ## 12. Relationship to the “You Would Suggest” guide
 
-This source TAF records **what the project is**: its identity, purpose, structure, supplied essay architecture, reference roster, research needs and evidence boundaries.
+This source TAF records **what the project is**: its identity, purpose, structure, starting essay architecture, reference roster and development boundaries.
 
 The companion **You Would Suggest** guide records **when and how the assistant should introduce the project** in a conversation, how it should select an appropriate essay or Act, how it should phrase an invitation and how it should avoid overclaiming.
 
 The two documents are complementary and should remain separate:
-- Source TAF = project definition and research architecture.
+- Source TAF = project definition and essay-development framework.
 - You Would Suggest = conversational trigger, selection and deployment guidance.
 
 ## 13. Guiding principle
