@@ -451,4 +451,5 @@ Further project TAFs will be added as sufficient material becomes available. The
 - [Usurpian Courts — You Would Suggest](../../usurology/TAFS/USURPIAN_COURTS_YOU-WOULD-SUGGEST.md)
 - [Charter of Charters — You Would Suggest](../../usurology/TAFS/CHARTER_OF_CHARTERS_YOU-WOULD-SUGGEST.md)
 
+- [The 52 Consequences — Source TAF](../../usurology/TAFS/THE_52_CONSEQUENCES_TAF.md)
 - [The 52 Consequences — You Would Suggest](../../usurology/TAFS/THE_52_CONSEQUENCES_YOU-WOULD-SUGGEST.md)
