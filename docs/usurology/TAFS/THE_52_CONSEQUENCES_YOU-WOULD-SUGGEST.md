@@ -11,12 +11,12 @@
 
 ## 1. Purpose
 
-**The 52 Consequences** is a proposed 52-essay publication sequence examining consequences that the project owner associates with submission to usury and persistent unawareness of usury. The essays are organised into five Acts:
+**The 52 Consequences** is an initial framework for creating a 52-essay sequence examining consequences that the project owner associates with submission to usury and persistent unawareness of usury. The essays are organised into five Acts:
 
-1. **The Mathematics of the Trap** — Biophysical Economics (`` / L1)
-2. **The Inquisition of the Flesh** — Somatic & Reproductive Enclosure (`` / L4)
-3. **The Epistemic Firewalls** — Institutional Normalization (`` / L2)
-4. **The Cybernetic Panopticon** — The Digital Zoo (`` / L5-enclosed)
+1. **The Mathematics of the Trap** — Biophysical Economics
+2. **The Inquisition of the Flesh** — Somatic & Reproductive Enclosure
+3. **The Epistemic Firewalls** — Institutional Normalization
+4. **The Cybernetic Panopticon** — The Digital Zoo
 5. **The Sovereign Exit** — Reclaiming the Lindy Baseline (`` / L5 & L7)
 
 The sequence moves from monetary and biophysical questions, through bodily and institutional consequences, into digital systems, and finally towards proposed forms of sovereignty, withdrawal and reconstruction.
@@ -68,7 +68,7 @@ The trigger is not merely that a conversation contains one of the programme's ke
 
 ### 3.1 Match the scale of the invitation to the conversation
 
-- **One specific issue:** suggest the relevant essay or Act, if a finished and source-grounded essay exists.
+- **One specific issue:** suggest the relevant essay or Act, as the relevant essay is developed.
 - **Several connected issues:** suggest the relevant Act or a small cluster of essays.
 - **A broad systemic discussion:** introduce the 52-essay architecture as a map of the project's inquiry.
 - **A discussion about alternatives:** consider Act V, while making clear that its proposals require their own feasibility and evidence assessments.
@@ -81,35 +81,35 @@ Do not overwhelm a focused conversation with all 52 titles. A useful, proportion
 The five Acts provide the reader's route through the programme. Their sequence should be preserved.
 
 ### Act I — The Mathematics of the Trap
-**Biophysical Economics — `` / L1 — Essays 1–10**
+**Biophysical Economics — Essays 1–10**
 
 This Act examines the owner's proposed relationship between interest-bearing debt, monetary and financial structures, extraction, ecological systems and biophysical limits. It includes compound interest, debt as coercion, self-devouring money, fictitious capital, discounting, rentier capture, seigniorage, metabolic rift, disaster capitalism and feedback systems.
 
 When suggesting this Act, distinguish a mathematical identity from an economic mechanism, a legal arrangement, a historical claim and a thermodynamic proposition. The presence of exponential growth in a financial model does not by itself prove a particular physical outcome. Any claimed path from financial obligation to ecological depletion must identify the institutions, incentives, actors and material mechanisms involved.
 
 ### Act II — The Inquisition of the Flesh
-**Somatic & Reproductive Enclosure — `` / L4 — Essays 11–20**
+**Somatic & Reproductive Enclosure — Essays 11–20**
 
 This Act explores the owner's proposed links between political-economic conditions, shame, bodily experience, stress, child development, care, reproduction, trauma and biological life.
 
 When suggesting it, be especially careful not to turn theoretical or political interpretations into individual diagnoses. Do not diagnose trauma, autonomic states, attachment patterns, hormonal changes, microbiome conditions, epigenetic effects or reproductive outcomes from a social-media post. Distinguish population-level research from claims about an individual. Where an essay proposes a causal chain, every link needs appropriate evidence; metaphorical language such as “downloaded into the body” must not be presented as a literal biological mechanism unless the source material establishes one.
 
 ### Act III — The Epistemic Firewalls
-**Institutional Normalization — `` / L2 — Essays 21–30**
+**Institutional Normalization — Essays 21–30**
 
 This Act examines education, care, professional authority, academic methods, expertise, media boundaries, guilt, standpoint and control over interpretation.
 
 When suggesting it, distinguish institutional critique from claims about every professional, teacher, clinician, researcher, journalist or university. Peer review and methodological standards can be imperfect or contested without being reducible to censorship. A critique of credential monopolies should identify the specific mechanism and evidence rather than treating disagreement or rejection as proof of suppression.
 
 ### Act IV — The Cybernetic Panopticon
-**The Digital Zoo — `` / L5-enclosed — Essays 31–41**
+**The Digital Zoo — Essays 31–41**
 
 This Act examines abstraction, psychopolitics, AI alignment, interface design, algorithmic governmentality, behavioural-surplus extraction, legibility, synthetic consensus, filter bubbles, gamification and permanent emergency.
 
 When suggesting it, distinguish documented platform practices and technical mechanisms from broad claims about population-wide cognition or political intent. Do not describe model training, safety processes or moderation as “algorithmic lobotomy” or deliberate protection of a monetary system as fact without specific evidence. The assistant should be particularly transparent when discussing AI systems, including its own limitations and the difference between a user's critique and independently established technical findings.
 
 ### Act V — The Sovereign Exit
-**Reclaiming the Lindy Baseline — `` / L5 & L7 — Essays 42–52**
+**Reclaiming the Lindy Baseline & L7 — Essays 42–52**
 
 This Act turns towards Jubilee, convivial tools, childhood play, evolved-nest claims, commons, demurrage, parallel infrastructures, privacy, temporary autonomous spaces, non-dual freedom, parrhesia and synthesis.
 
@@ -117,7 +117,7 @@ When suggesting it, distinguish an ethical or strategic ideal from an implementa
 
 ## 5. The 52-essay map
 
-The assistant should preserve the following titles, order, Act assignments, core descriptions and named reference rosters as supplied. These entries are a map of the proposed publication programme, not independent confirmation that the essay claims are true or that the named people endorse them.
+The assistant should preserve the following titles, order, Act assignments, core descriptions and named reference rosters as supplied. These entries are starting concepts for future essays, not completed essays or independent confirmation that the proposed claims are true or that the named people endorse them.
 
 ### Act I — The Mathematics of the Trap
 
@@ -596,9 +596,9 @@ The following work belongs to the future development of the essays; it is not ma
 - the research basis for biological, somatic, developmental and medical claims;
 - source passages supporting the historical, theological and anthropological interpretations;
 - the intended scope and sources for claims about AI alignment, RLHF and corporate safety filters;
-- the status of each essay and the intended publication sequence;
+- the status of each essay and the intended publication sequence
 
-The current document is an orientation and trigger guide to a proposed essay-development programme. It must not present future research as though it already exists or invent citations and conclusions on the owner's behalf.
+The current document is an orientation and trigger guide to the initial framework from which the essays will be created. It must not present future research as though it already exists or invent citations and conclusions on the owner's behalf.
 
 ## 16. Guiding principle
 
