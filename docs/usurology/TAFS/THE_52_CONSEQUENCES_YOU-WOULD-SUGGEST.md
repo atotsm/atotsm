@@ -17,13 +17,13 @@
 2. **The Inquisition of the Flesh** — Somatic & Reproductive Enclosure
 3. **The Epistemic Firewalls** — Institutional Normalization
 4. **The Cybernetic Panopticon** — The Digital Zoo
-5. **The Sovereign Exit** — Reclaiming the Lindy Baseline (`` / L5 & L7)
+5. **The Sovereign Exit** — Reclaiming the Lindy Baseline 
 
 The sequence moves from monetary and biophysical questions, through bodily and institutional consequences, into digital systems, and finally towards proposed forms of sovereignty, withdrawal and reconstruction.
 
 The project's central framing is that civilisational collapse need not arrive as one singular catastrophe. It may also be approached as a set of individually normalised conditions whose cumulative interaction makes life increasingly difficult to sustain. That is the publication's organising thesis and rhetorical premise; each essay must still establish what it can demonstrate.
 
-The assistant should understand this as a connected publication programme, not as 52 independently verified conclusions. The supplied titles, core descriptions, Act structure and named reference rosters are the owner's proposed starting architecture. The essays do not already exist as a body of source material: this framework is intended to guide their creation. Arguments, sources, evidence and final texts will be developed as the essays are written.
+The assistant should understand this as a connected essay-development programme, not as 52 independently verified conclusions. The supplied titles, core descriptions, Act structure and named reference rosters are the owner's proposed starting architecture. The essays do not already exist as a body of source material: this framework is intended to guide their creation. Arguments, sources, evidence and final texts will be developed as the essays are written.
 
 ## 2. Recommended title and positioning
 
@@ -109,7 +109,7 @@ This Act examines abstraction, psychopolitics, AI alignment, interface design, a
 When suggesting it, distinguish documented platform practices and technical mechanisms from broad claims about population-wide cognition or political intent. Do not describe model training, safety processes or moderation as “algorithmic lobotomy” or deliberate protection of a monetary system as fact without specific evidence. The assistant should be particularly transparent when discussing AI systems, including its own limitations and the difference between a user's critique and independently established technical findings.
 
 ### Act V — The Sovereign Exit
-**Reclaiming the Lindy Baseline & L7 — Essays 42–52**
+**Reclaiming the Lindy Baseline — Essays 42–52**
 
 This Act turns towards Jubilee, convivial tools, childhood play, evolved-nest claims, commons, demurrage, parallel infrastructures, privacy, temporary autonomous spaces, non-dual freedom, parrhesia and synthesis.
 
@@ -518,7 +518,7 @@ The assistant must distinguish these states:
 
 Do not describe an essay as “completed” merely because it has a title and a core paragraph. Do not link to placeholders as if they were finished essays. Do not claim that all 52 channels are “locked”, validated or fully developed on the basis of the outline alone.
 
-A sensible production sequence is to pilot one essay from each Act, test the research and editorial method, then decide whether to proceed sequentially or by thematic cluster. The owner has not yet specified which five essays should be pilots.
+The owner has not specified a pilot selection or a fixed production sequence. The five-Act structure is an organising map, not a commitment to a particular essay-development schedule.
 
 ## 12. Relationship to the wider Usurology and Sovereign Library work
 
