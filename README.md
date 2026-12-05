@@ -27,6 +27,11 @@ The public homepage is a lightweight static site:
 
 - `index.html` — current homepage.
 - `docs/website-audit-v1.md` — standards-based expert-method desk audit and remaining validation work.
+- `docs/aiology/authentic-intelligence-assistant/PROJECT_CHARTER.md` — project charter for the Authentic Intelligence Assistant, including its applied and generalisable development tracks.
+- `docs/aiology/authentic-intelligence-assistant/INITIAL_USURY_KNOWLEDGE_STACK.md` — the initial seven-part Usurology knowledge domain selected for the assistant pilot.
+- `docs/aiology/TAF_METHODOLOGY.md` — provisional TAF methodology compared across the supplied ZIP 01 and ZIP 02 examples.
+- `docs/usurology/TAFS/THE_52_CONSEQUENCES_TAF.md` — source definition and 52-essay architecture for The Sovereign Library.
+- `docs/usurology/TAFS/THE_52_CONSEQUENCES_YOU-WOULD-SUGGEST.md` — conversational triggers and deployment guidance for the 52-essay sequence.
 
 ## Local development
 
