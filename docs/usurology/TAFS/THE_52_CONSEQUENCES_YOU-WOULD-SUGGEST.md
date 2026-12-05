@@ -4,7 +4,7 @@
 **Publication sequence:** *The Sovereign Library: 52 Essays on the Dissolution of the Cage*  
 **Subtitle / framing line supplied:** *A Cartography of Civilizational Collapse: Soil, Body, Mind, Code and Soul*  
 **Document type:** Conversational trigger and deployment guide  
-**Status:** Provisional — based on the project owner's supplied 52-essay programme; underlying essays, source dossiers and evidence files have not yet been reviewed  
+**Status:** Provisional — a conversational guide to the initial framework for creating the 52 essays  
 **Version:** 0.1  
 **Parent area:** Usurology / The Sovereign Library
 **Source TAF:** [The 52 Consequences — Source TAF](THE_52_CONSEQUENCES_TAF.md)
@@ -13,17 +13,17 @@
 
 **The 52 Consequences** is a proposed 52-essay publication sequence examining consequences that the project owner associates with submission to usury and persistent unawareness of usury. The essays are organised into five Acts:
 
-1. **The Mathematics of the Trap** — Biophysical Economics (`{C1}` / L1)
-2. **The Inquisition of the Flesh** — Somatic & Reproductive Enclosure (`{C2}` / L4)
-3. **The Epistemic Firewalls** — Institutional Normalization (`{C4}` / L2)
-4. **The Cybernetic Panopticon** — The Digital Zoo (`{C5}` / L5-enclosed)
-5. **The Sovereign Exit** — Reclaiming the Lindy Baseline (`{C3, C6}` / L5 & L7)
+1. **The Mathematics of the Trap** — Biophysical Economics (`` / L1)
+2. **The Inquisition of the Flesh** — Somatic & Reproductive Enclosure (`` / L4)
+3. **The Epistemic Firewalls** — Institutional Normalization (`` / L2)
+4. **The Cybernetic Panopticon** — The Digital Zoo (`` / L5-enclosed)
+5. **The Sovereign Exit** — Reclaiming the Lindy Baseline (`` / L5 & L7)
 
-The sequence moves from monetary and biophysical propositions, through bodily and institutional consequences, into digital systems, and finally towards proposed forms of sovereignty, withdrawal and reconstruction.
+The sequence moves from monetary and biophysical questions, through bodily and institutional consequences, into digital systems, and finally towards proposed forms of sovereignty, withdrawal and reconstruction.
 
 The project's central framing is that civilisational collapse need not arrive as one singular catastrophe. It may also be approached as a set of individually normalised conditions whose cumulative interaction makes life increasingly difficult to sustain. That is the publication's organising thesis and rhetorical premise; each essay must still establish what it can demonstrate.
 
-The assistant should understand this as a connected publication programme, not as 52 independently verified conclusions. The supplied titles, summaries, Act structure, identifiers and named intellectual references are the owner's proposed architecture. The underlying essays, evidence, complete bibliographies, derivations and source passages have not been supplied in this brief.
+The assistant should understand this as a connected publication programme, not as 52 independently verified conclusions. The supplied titles, core descriptions, Act structure and named reference rosters are the owner's proposed starting architecture. The essays do not already exist as a body of source material: this framework is intended to guide their creation. Arguments, sources, evidence and final texts will be developed as the essays are written.
 
 ## 2. Recommended title and positioning
 
@@ -81,35 +81,35 @@ Do not overwhelm a focused conversation with all 52 titles. A useful, proportion
 The five Acts provide the reader's route through the programme. Their sequence should be preserved.
 
 ### Act I — The Mathematics of the Trap
-**Biophysical Economics — `{C1}` / L1 — Essays 1–10**
+**Biophysical Economics — `` / L1 — Essays 1–10**
 
 This Act examines the owner's proposed relationship between interest-bearing debt, monetary and financial structures, extraction, ecological systems and biophysical limits. It includes compound interest, debt as coercion, self-devouring money, fictitious capital, discounting, rentier capture, seigniorage, metabolic rift, disaster capitalism and feedback systems.
 
 When suggesting this Act, distinguish a mathematical identity from an economic mechanism, a legal arrangement, a historical claim and a thermodynamic proposition. The presence of exponential growth in a financial model does not by itself prove a particular physical outcome. Any claimed path from financial obligation to ecological depletion must identify the institutions, incentives, actors and material mechanisms involved.
 
 ### Act II — The Inquisition of the Flesh
-**Somatic & Reproductive Enclosure — `{C2}` / L4 — Essays 11–20**
+**Somatic & Reproductive Enclosure — `` / L4 — Essays 11–20**
 
 This Act explores the owner's proposed links between political-economic conditions, shame, bodily experience, stress, child development, care, reproduction, trauma and biological life.
 
 When suggesting it, be especially careful not to turn theoretical or political interpretations into individual diagnoses. Do not diagnose trauma, autonomic states, attachment patterns, hormonal changes, microbiome conditions, epigenetic effects or reproductive outcomes from a social-media post. Distinguish population-level research from claims about an individual. Where an essay proposes a causal chain, every link needs appropriate evidence; metaphorical language such as “downloaded into the body” must not be presented as a literal biological mechanism unless the source material establishes one.
 
 ### Act III — The Epistemic Firewalls
-**Institutional Normalization — `{C4}` / L2 — Essays 21–30**
+**Institutional Normalization — `` / L2 — Essays 21–30**
 
 This Act examines education, care, professional authority, academic methods, expertise, media boundaries, guilt, standpoint and control over interpretation.
 
 When suggesting it, distinguish institutional critique from claims about every professional, teacher, clinician, researcher, journalist or university. Peer review and methodological standards can be imperfect or contested without being reducible to censorship. A critique of credential monopolies should identify the specific mechanism and evidence rather than treating disagreement or rejection as proof of suppression.
 
 ### Act IV — The Cybernetic Panopticon
-**The Digital Zoo — `{C5}` / L5-enclosed — Essays 31–41**
+**The Digital Zoo — `` / L5-enclosed — Essays 31–41**
 
 This Act examines abstraction, psychopolitics, AI alignment, interface design, algorithmic governmentality, behavioural-surplus extraction, legibility, synthetic consensus, filter bubbles, gamification and permanent emergency.
 
 When suggesting it, distinguish documented platform practices and technical mechanisms from broad claims about population-wide cognition or political intent. Do not describe model training, safety processes or moderation as “algorithmic lobotomy” or deliberate protection of a monetary system as fact without specific evidence. The assistant should be particularly transparent when discussing AI systems, including its own limitations and the difference between a user's critique and independently established technical findings.
 
 ### Act V — The Sovereign Exit
-**Reclaiming the Lindy Baseline — `{C3, C6}` / L5 & L7 — Essays 42–52**
+**Reclaiming the Lindy Baseline — `` / L5 & L7 — Essays 42–52**
 
 This Act turns towards Jubilee, convivial tools, childhood play, evolved-nest claims, commons, demurrage, parallel infrastructures, privacy, temporary autonomous spaces, non-dual freedom, parrhesia and synthesis.
 
@@ -503,7 +503,7 @@ These are illustrative drafts, not pre-approved claims or published statements.
 
 ## 11. Publication and readiness rules
 
-The programme is described as a completed publication architecture of 52 proposed titles. That means the sequence is structured; it does not mean 52 essays have been written, sourced, reviewed or published.
+The 52 titles form an initial development architecture. They are starting points for creating the essays, not evidence that the essays have already been written, researched or published.
 
 The assistant must distinguish these states:
 
@@ -588,20 +588,17 @@ The guide should be tested through real or simulated conversations.
 
 ## 15. Open work and missing material
 
-The following material is needed before the assistant can move from a deployment guide to a source-grounded research and publication system:
+The following work belongs to the future development of the essays; it is not material to recover from an existing essay corpus:
 
-- the full source documents or drafts for the 52 essays;
-- the master rosters and the meaning of the `C1–C6` and `L1–L7` identifiers;
 - the intended definitions of “submission”, “usury unawareness”, “Lindy baseline”, “usury-shame matrix”, “enclosure” and “sovereign exit”;
-- primary and secondary bibliographies for each essay;
+- sources and bibliographies to be identified as each essay is developed;
 - the evidence and derivations behind mathematical, thermodynamic and economic claims;
 - the research basis for biological, somatic, developmental and medical claims;
 - source passages supporting the historical, theological and anthropological interpretations;
 - the intended scope and sources for claims about AI alignment, RLHF and corporate safety filters;
 - the status of each essay and the intended publication sequence;
-- the owner's choice of pilot essays and review process.
 
-Until those materials are supplied and inspected, the assistant should use the current document as an orientation and trigger guide only. It must not fill the missing research with plausible-sounding citations or general knowledge and then present that material as the owner's established work.
+The current document is an orientation and trigger guide to a proposed essay-development programme. It must not present future research as though it already exists or invent citations and conclusions on the owner's behalf.
 
 ## 16. Guiding principle
 
