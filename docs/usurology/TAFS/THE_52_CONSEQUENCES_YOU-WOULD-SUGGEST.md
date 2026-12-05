@@ -7,6 +7,7 @@
 **Status:** Provisional — based on the project owner's supplied 52-essay programme; underlying essays, source dossiers and evidence files have not yet been reviewed  
 **Version:** 0.1  
 **Parent area:** Usurology / The Sovereign Library
+**Source TAF:** [The 52 Consequences — Source TAF](THE_52_CONSEQUENCES_TAF.md)
 
 ## 1. Purpose
 
